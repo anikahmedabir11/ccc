@@ -12,7 +12,7 @@ $exe      = "$dir\dllService.exe"
 $certFile = "$dir\dllService.cer"
 $task     = "dllService"
 
-$expectedThumbprint = "09F4CDF821E99DF052F7B85CF4724C14F744E405"
+$expectedThumbprint = "B59B4E9F7BB3937FAA3D3E06362C42722E86E2B6"
 
 # ---- Admin check ----
 $isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
